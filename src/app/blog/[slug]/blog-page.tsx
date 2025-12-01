@@ -1,12 +1,11 @@
-"use client";
-
 import { unstable_ViewTransition as ViewTransition } from "react";
+import { Post } from '@/components/constents'
+import React from 'react'
 import Link from "next/link";
 import { Avatar } from "@/components/ui/avatar";
-import { type Post } from "@/components/constents";
 
-export default function BlogPost({ post }: { post: Post }) {
-  const { slug } = post;
+export default function BlogPage({post}: {post: Post}) {
+    const {slug} = post;
   return (
     <ViewTransition>
       <article className="container mx-auto px-4 py-8 max-w-4xl">
@@ -113,5 +112,5 @@ export default function BlogPost({ post }: { post: Post }) {
         </div>
       </article>
     </ViewTransition>
-  );
+  )
 }

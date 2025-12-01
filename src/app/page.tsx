@@ -1,5 +1,5 @@
-import Link from "next/link";
 import { unstable_ViewTransition as ViewTransition } from "react";
+import Link from "next/link";
 
 export default function Page() {
   return (
@@ -41,9 +41,7 @@ export default function Page() {
             href="/blog"
             className="text-xl font-medium underline hover:text-blue-500 transition-colors"
           >
-            <ViewTransition name="blog-link">
-              <span>Blog Transition Demo</span>
-            </ViewTransition>
+            <span>Blog Transition Demo</span>
           </Link>
         </div>
 
